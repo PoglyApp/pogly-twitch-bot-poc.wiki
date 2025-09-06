@@ -85,8 +85,6 @@ Edits the text content of an existing text element.
 stdb.EditTextByID(100, "Updated message");
 ```
 
-## Images
-
 ### `SpawnImage(elementDataID, layout, width?, height?)`
 Spawns an image element from an existing `ElementData`.  
 Defaults to `dataWidth` and `dataHeight` if not provided.
