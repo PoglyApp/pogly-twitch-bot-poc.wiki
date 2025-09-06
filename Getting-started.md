@@ -46,3 +46,6 @@ export default template;
 The command gets couple arguments:
 * ``tags`` various information about the message sender.
 * ``args`` the arguments given to the command.
+
+# Developing custom features
+You can find basic examples for different features in the [Examples page](https://github.com/PoglyApp/pogly-twitch-bot-poc/wiki/Examples).
